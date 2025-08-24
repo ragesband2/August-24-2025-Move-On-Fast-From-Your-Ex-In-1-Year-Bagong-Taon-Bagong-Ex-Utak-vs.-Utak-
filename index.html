@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Love Chemical Reactions of Heartbreak</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #555;
+            font-weight: 500;
+        }
+        
+        .reactions-container {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        
+        .reaction-item {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin-bottom: 10px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .reaction-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .reaction-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #ff6b6b;
+            margin-right: 15px;
+            min-width: 40px;
+            text-align: center;
+        }
+        
+        .reaction-content {
+            flex-grow: 1;
+        }
+        
+        .reaction-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        
+        .reaction-description {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        
+        .summary-section {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .summary-button {
+            background: linear-gradient(45deg, #ff6b6b, #ffa726);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .summary-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+        
+        .speaking-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #ff6b6b;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .speaking-indicator.show {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>10 Love Chemical Reactions Of Heartbreak</h1>
+            <p class="subtitle">To Move On Fast From Your Ex In 1 Year</p>
+            <p class="subtitle">🎉 Bagong Taon, Bagong Ex! 💔</p>
+            <p class="subtitle">Utak vs. Utak</p>
+        </header>
+        
+        <div class="reactions-container">
+            <div class="reaction-item" data-reaction="1">
+                <span class="reaction-number">1️⃣</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">Denial Reaction</div>
+                    <div class="reaction-description">"This isn't happening... it's just a phase"</div>
+                </div>
+            </div>
+            
+            <div class="reaction-item" data-reaction="2">
+                <span class="reaction-number">2️⃣</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">Anger Eruption</div>
+                    <div class="reaction-description">"Why did they hurt me? This isn't fair!"</div>
+                </div>
+            </div>
+            
+            <div class="reaction-item" data-reaction="3">
+                <span class="reaction-number">3️⃣</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">Bargaining Phase</div>
+                    <div class="reaction-description">"If only I had been better... please come back"</div>
+                </div>
+            </div>
+            
+            <div class="reaction-item" data-reaction="4">
+                <span class="reaction-number">4️⃣</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">Depression Sinkhole</div>
+                    <div class="reaction-description">"Nothing matters anymore... why bother?"</div>
+                </div>
+            </div>
+            
+            <div class="reaction-item" data-reaction="5">
+                <span class="reaction-number">5️⃣</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">Acceptance Awakening</div>
+                    <div class="reaction-description">"It's over, but I can rebuild my life"</div>
+                </div>
+            </div>
+            
+            <div class="reaction-item" data-reaction="6">
+                <span class="reaction-number">6️⃣</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">Self-Reflection Mirror</div>
+                    <div class="reaction-description">"What lessons did this teach me about love?"</div>
+                </div>
+            </div>
+            
+            <div class="reaction-item" data-reaction="7">
+                <span class="reaction-number">7️⃣</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">Self-Care Revolution</div>
+                    <div class="reaction-description">"My happiness comes first from now on"</div>
+                </div>
+            </div>
+            
+            <div class="reaction-item" data-reaction="8">
+                <span class="reaction-number">8️⃣</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">New Hobby Discovery</div>
+                    <div class="reaction-description">"I never knew I loved hiking this much!"</div>
+                </div>
+            </div>
+            
+            <div class="reaction-item" data-reaction="9">
+                <span class="reaction-number">9️⃣</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">Social Renaissance</div>
+                    <div class="reaction-description">"Meeting new people feels exciting again"</div>
+                </div>
+            </div>
+            
+            <div class="reaction-item" data-reaction="10">
+                <span class="reaction-number">🔟</span>
+                <div class="reaction-content">
+                    <div class="reaction-title">Gratitude Transformation</div>
+                    <div class="reaction-description">"Thankful for the memories, ready for new adventures"</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="summary-section">
+            <button class="summary-button" id="summaryButton">
+                🔮 Listen to Our AI Voices Discuss Healing Journey
+            </button>
+        </div>
+    </div>
+    
+    <div class="speaking-indicator" id="speakingIndicator">
+        🗣️ AI Voice Speaking...
+    </div>
+
+    <script>
+        // Text-to-speech functionality
+        const synth = window.speechSynthesis;
+        const speakingIndicator = document.getElementById('speakingIndicator');
+        
+        // Reaction texts
+        const reactions = [
+            "Denial Reaction: This isn't happening... it's just a phase",
+            "Anger Eruption: Why did they hurt me? This isn't fair!",
+            "Bargaining Phase: If only I had been better... please come back",
+            "Depression Sinkhole: Nothing matters anymore... why bother?",
+            "Acceptance Awakening: It's over, but I can rebuild my life",
+            "Self-Reflection Mirror: What lessons did this teach me about love?",
+            "Self-Care Revolution: My happiness comes first from now on",
+            "New Hobby Discovery: I never knew I loved hiking this much!",
+            "Social Renaissance: Meeting new people feels exciting again",
+            "Gratitude Transformation: Thankful for the memories, ready for new adventures"
+        ];
+        
+        // Summary texts for dual voices
+        const summaryVoice1 = "Heartbreak is tough, but it's also an opportunity for growth. Every ending marks a new beginning.";
+        const summaryVoice2 = "Yes, moving on isn't about forgetting, but about learning to love yourself more than anyone else ever could.";
+        
+        // Function to speak text
+        function speak(text, voiceIndex = 0) {
+            return new Promise((resolve) => {
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set different voices for variety
+                const voices = synth.getVoices();
+                if (voices.length > 1) {
+                    utterance.voice = voices[voiceIndex % voices.length];
+                }
+                
+                utterance.rate = 0.9 + Math.random() * 0.2; // Slight random variation
+                utterance.pitch = 0.8 + Math.random() * 0.4;
+                
+                utterance.onend = () => {
+                    resolve();
+                };
+                
+                synth.speak(utterance);
+            });
+        }
+        
+        // Handle reaction clicks
+        document.querySelectorAll('.reaction-item').forEach(item => {
+            item.addEventListener('click', async () => {
+                const reactionNum = parseInt(item.dataset.reaction) - 1;
+                const text = reactions[reactionNum];
+                
+                // Show indicator
+                speakingIndicator.classList.add('show');
+                
+                try {
+                    await speak(text);
+                } catch (error) {
+                    console.error("Speech synthesis error:", error);
+                }
+                
+                // Hide indicator
+                setTimeout(() => {
+                    speakingIndicator.classList.remove('show');
+                }, 500);
+            });
+        });
+        
+        // Handle summary button click
+        document.getElementById('summaryButton').addEventListener('click', async () => {
+            speakingIndicator.classList.add('show');
+            
+            try {
+                // Speak both summaries consecutively
+                await speak(summaryVoice1, 0);
+                await speak(summaryVoice2, 1);
+            } catch (error) {
+                console.error("Speech synthesis error:", error);
+            }
+            
+            setTimeout(() => {
+                speakingIndicator.classList.remove('show');
+            }, 500);
+        });
+        
+        // Load voices when available
+        if (synth.onvoiceschanged !== undefined) {
+            synth.onvoiceschanged = () => {
+                console.log("Voices loaded:", synth.getVoices().length);
+            };
+        }
+    </script>
+</body>
+</html>
